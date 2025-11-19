@@ -1,0 +1,20 @@
+<div>
+    <p class="text-gray-600 mb-6">Here are our products:</p>
+    {{if .Products}}
+    <ul
+        class="divide-y divide-gray-200 border border-gray-200 rounded-lg overflow-hidden"
+    >
+        {{range .Products}}
+        <li class="px-4 py-3 hover:bg-sky-50 transition">
+            <span class="text-gray-800 font-medium">{{.}}</span>
+        </li>
+        {{end}}
+    </ul>
+    {{else}}
+    <div
+        class="p-6 bg-yellow-50 border-l-4 border-yellow-400 text-yellow-700 rounded"
+    >
+        <p>No products available at the moment.</p>
+    </div>
+    {{end}}
+</div>
